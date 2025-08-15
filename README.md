@@ -43,8 +43,6 @@ Here’s how the system looks in action:
 
 ![Final](Fourth.png)
 
-*If screenshots aren’t visible, please add them to a `screenshots` folder in your repository.*
-
 ---
 
 ## 🖥️ How to Run
