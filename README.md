@@ -29,7 +29,7 @@ Here’s how the system looks in action:
 
 ### Main Menu
 
-![Main Menu](https://raw.githubusercontent.com/yash09u12/Student_Record_Management_System_C/main/screenshots/main_menu.png)
+![Main Menu](First.png)
 
 ### Add Student Record
 
