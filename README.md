@@ -33,11 +33,15 @@ Here’s how the system looks in action:
 
 ### Add Student Record
 
-![Add Student](https://raw.githubusercontent.com/yash09u12/Student_Record_Management_System_C/main/screenshots/add_student.png)
+![Add Student](Second.png)
 
 ### Display List
 
-![Display List](https://raw.githubusercontent.com/yash09u12/Student_Record_Management_System_C/main/screenshots/display_list.png)
+![Display List](Third.png)
+
+### Final
+
+![Final](Fourth.png)
 
 *If screenshots aren’t visible, please add them to a `screenshots` folder in your repository.*
 
